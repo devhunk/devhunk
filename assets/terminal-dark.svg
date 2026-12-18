@@ -103,7 +103,7 @@
     <text x="408" y="168" class="mono" font-size="13" fill="#CDD6F4">SwiftUI Apps · Cloudflare Edge · Local AI</text>
 
     <text x="302" y="190" class="mono" font-size="13" font-weight="600" fill="#94E2D5">Langs</text>
-    <text x="408" y="190" class="mono" font-size="13" fill="#CDD6F4">Swift · TypeScript · Go · Python · Rust</text>
+    <text x="408" y="190" class="mono" font-size="13" fill="#CDD6F4">Swift · TypeScript · Go · Python · C/C++ · Rust</text>
 
     <text x="302" y="212" class="mono" font-size="13" font-weight="600" fill="#A6E3A1">Platforms</text>
     <text x="408" y="212" class="mono" font-size="13" fill="#CDD6F4">macOS · iOS · watchOS · Windows</text>
