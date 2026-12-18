@@ -47,9 +47,9 @@
 <p align="center">
   <a href="https://skillicons.dev">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=swift%2Capple%2Cts%2Cgo%2Cpy%2Crust%2Ccloudflare%2Cdocker%2Cgit%2Clinux&theme=dark&perline=10" />
-      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=swift%2Capple%2Cts%2Cgo%2Cpy%2Crust%2Ccloudflare%2Cdocker%2Cgit%2Clinux&theme=light&perline=10" />
-      <img alt="Tech stack icons: Swift, Apple, TypeScript, Go, Python, Rust, Cloudflare, Docker, Git, Linux" src="https://skillicons.dev/icons?i=swift%2Capple%2Cts%2Cgo%2Cpy%2Crust%2Ccloudflare%2Cdocker%2Cgit%2Clinux&theme=dark&perline=10" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=swift%2Capple%2Clinux%2Cgit%2Ccloudflare%2Cpy%2Cts%2Cgo%2Crust%2Cdocker&theme=dark&perline=10" />
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=swift%2Capple%2Clinux%2Cgit%2Ccloudflare%2Cpy%2Cts%2Cgo%2Crust%2Cdocker&theme=light&perline=10" />
+      <img alt="Tech stack icons: Swift, Apple, Linux, Git, Cloudflare, Python, TypeScript, Go, Rust, Docker" src="https://skillicons.dev/icons?i=swift%2Capple%2Clinux%2Cgit%2Ccloudflare%2Cpy%2Cts%2Cgo%2Crust%2Cdocker&theme=dark&perline=10" />
     </picture>
   </a>
 </p>
