@@ -65,13 +65,13 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=devhunk&show_icons=true&count_private=true&bg_color=1e1e2e&title_color=cba6f7&text_color=cdd6f4&icon_color=89b4fa&border_color=313244&border_radius=12&ring_color=cba6f7" />
     <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=devhunk&show_icons=true&count_private=true&bg_color=eff1f5&title_color=8839ef&text_color=4c4f69&icon_color=1e66f5&border_color=ccd0da&border_radius=12&ring_color=8839ef" />
-    <img alt="devhunk GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=devhunk&show_icons=true&count_private=true&bg_color=1e1e2e&title_color=cba6f7&text_color=cdd6f4&icon_color=89b4fa&border_color=313244&border_radius=12&ring_color=cba6f7" height="172" />
+    <img alt="devhunk GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=devhunk&show_icons=true&count_private=true&bg_color=1e1e2e&title_color=cba6f7&text_color=cdd6f4&icon_color=89b4fa&border_color=313244&border_radius=12&ring_color=cba6f7" height="182" />
   </picture>
   &nbsp;
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=devhunk&layout=compact&langs_count=6&count_private=true&bg_color=1e1e2e&title_color=cba6f7&text_color=cdd6f4&border_color=313244&border_radius=12&card_width=320" />
     <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=devhunk&layout=compact&langs_count=6&count_private=true&bg_color=eff1f5&title_color=8839ef&text_color=4c4f69&border_color=ccd0da&border_radius=12&card_width=320" />
-    <img alt="devhunk Top Languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=devhunk&layout=compact&langs_count=6&count_private=true&bg_color=1e1e2e&title_color=cba6f7&text_color=cdd6f4&border_color=313244&border_radius=12&card_width=320" height="172" />
+    <img alt="devhunk Top Languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=devhunk&layout=compact&langs_count=6&count_private=true&bg_color=1e1e2e&title_color=cba6f7&text_color=cdd6f4&border_color=313244&border_radius=12&card_width=320" height="182" />
   </picture>
 </p>
 
@@ -80,14 +80,6 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=devhunk&card_width=840&card_height=168&border_radius=12&background=1e1e2e&border=313244&stroke=313244&ring=cba6f7&fire=fab387&currStreakNum=cdd6f4&sideNums=cdd6f4&currStreakLabel=cba6f7&sideLabels=89b4fa&dates=a6adc8" />
     <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=devhunk&card_width=840&card_height=168&border_radius=12&background=eff1f5&border=ccd0da&stroke=ccd0da&ring=8839ef&fire=fe640b&currStreakNum=4c4f69&sideNums=4c4f69&currStreakLabel=8839ef&sideLabels=1e66f5&dates=6c6f85" />
     <img alt="devhunk GitHub Streak" src="https://streak-stats.demolab.com/?user=devhunk&card_width=840&card_height=168&border_radius=12&background=1e1e2e&border=313244&stroke=313244&ring=cba6f7&fire=fab387&currStreakNum=cdd6f4&sideNums=cdd6f4&currStreakLabel=cba6f7&sideLabels=89b4fa&dates=a6adc8" width="100%" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=devhunk&bg_color=1e1e2e&color=cdd6f4&line=cba6f7&point=89b4fa&area=true&area_color=cba6f7&title_color=cba6f7&border_color=313244&radius=12" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=devhunk&bg_color=eff1f5&color=4c4f69&line=8839ef&point=1e66f5&area=true&area_color=8839ef&title_color=8839ef&border_color=ccd0da&radius=12" />
-    <img alt="devhunk Contribution Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=devhunk&bg_color=1e1e2e&color=cdd6f4&line=cba6f7&point=89b4fa&area=true&area_color=cba6f7&title_color=cba6f7&border_color=313244&radius=12" width="100%" />
   </picture>
 </p>
 
