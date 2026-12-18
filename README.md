@@ -21,18 +21,11 @@
       <img alt="X @MareixHunk" src="https://img.shields.io/badge/@MareixHunk-313244?style=for-the-badge&logo=x&logoColor=CDD6F4&labelColor=313244" height="26" />
     </picture>
   </a>
-  <a href="https://github.com/Darock-Studio">
+  <a href="mailto:ceohunk@gmail.com">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/@Darock--Studio-313244?style=for-the-badge&logo=github&logoColor=89B4FA&labelColor=313244" />
-      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/@Darock--Studio-E6E9EF?style=for-the-badge&logo=github&logoColor=1E66F5&labelColor=E6E9EF" />
-      <img alt="Darock-Studio" src="https://img.shields.io/badge/@Darock--Studio-313244?style=for-the-badge&logo=github&logoColor=89B4FA&labelColor=313244" height="26" />
-    </picture>
-  </a>
-  <a href="https://github.com/open-city-ai">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/@open--city--ai-313244?style=for-the-badge&logo=github&logoColor=94E2D5&labelColor=313244" />
-      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/@open--city--ai-E6E9EF?style=for-the-badge&logo=github&logoColor=179299&labelColor=E6E9EF" />
-      <img alt="open-city-ai" src="https://img.shields.io/badge/@open--city--ai-313244?style=for-the-badge&logo=github&logoColor=94E2D5&labelColor=313244" height="26" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/ceohunk@gmail.com-313244?style=for-the-badge&logo=gmail&logoColor=F38BA8&labelColor=313244" />
+      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/ceohunk@gmail.com-E6E9EF?style=for-the-badge&logo=gmail&logoColor=D20F39&labelColor=E6E9EF" />
+      <img alt="Email ceohunk@gmail.com" src="https://img.shields.io/badge/ceohunk@gmail.com-313244?style=for-the-badge&logo=gmail&logoColor=F38BA8&labelColor=313244" height="26" />
     </picture>
   </a>
 </p>
